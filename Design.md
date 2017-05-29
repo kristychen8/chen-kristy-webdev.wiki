@@ -1,3 +1,5 @@
 MovieTag helps you discover new movies, keep track of the ones you watched, share your opinion and design a schedule for you to watch movies near you. 
 
 [UML Diagram](https://docs.google.com/document/d/1PtPsz3R-hIQd_dF53dziom4cdQDyue7GRrhCYSfhhJI/edit?usp=sharing)
+
+Admins are connected to users. Users are connected to the lists they own (watched, to watch, liked movies, disliked movies). The movies on the list are connected to individual movies which contain many casts and directors (cast and directors are in many movies), and many comments and ratings. The comments and ratings are connected by the user who created them. Each comment also contains like and dislike attributes which are also referenced to the user who liked/disliked it. Moreover, The User's zipcode is connected to many theaters. The theater contains many movies and the movie contains many showtimes. 
