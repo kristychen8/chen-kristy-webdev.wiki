@@ -23,8 +23,5 @@ As a user you can:
         * navigate to a list of users who added the movie to AlreadyWatched list
             * In the list of users page, you can view the user's details and follow the user. 
 * search for showtimes by inputting your zipcode
-    * select a theater and date
-        * select the shows you want to watch in that certain day and input a time length to account for previews
-            * build your schedule by clicking on the radio button of the certain showtimes for each movie
-            * save your movie schedule 
+    * select a theater and view movie schedules for the theater
 
